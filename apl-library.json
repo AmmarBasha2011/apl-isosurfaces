@@ -1,20 +1,20 @@
 {
-  "name": "isosurfaces",
-  "package": "isosurfaces",
-  "version": "1.0.0",
-  "title": "مكتبة isosurfaces — مكتبة isosurfaces للغة APL للغة APL",
-  "description": "مكتبة isosurfaces للغة APL. كلمات عربية للغة APL تلف حزمة isosurfaces.",
-  "entry": "isosurfaces_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "isosurfaces"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "isosurfaces"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-isosurfaces"
+ "name": "isosurfaces",
+ "package": "isosurfaces",
+ "version": "1.0.0",
+ "title": "مكتبة isosurfaces للغة APL",
+ "description": "مكتبة isosurfaces للغة APL. كلمات عربية للغة APL تلف حزمة isosurfaces.",
+ "entry": "isosurfaces_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "isosurfaces"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "isosurfaces"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-isosurfaces"
 }
